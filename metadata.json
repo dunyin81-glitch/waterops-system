@@ -1,0 +1,8 @@
+{
+  "name": "WaterOps 水务管理系统",
+  "description": "一个专业、精准且具有现代感的全方位水务运营管理平台，涵盖实时监控、运维调度、费用收缴及数据分析。",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
